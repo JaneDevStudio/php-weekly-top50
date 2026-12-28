@@ -67,3 +67,4 @@
 - 第50期 (2026-12-07) [HTML](docs/top50-2026-W50.html) · [MD](releases/top50-2026-W50.md)
 - 第51期 (2026-12-14) [HTML](docs/top50-2026-W51.html) · [MD](releases/top50-2026-W51.md)
 - 第52期 (2026-12-21) [HTML](docs/top50-2026-W52.html) · [MD](releases/top50-2026-W52.md)
+- 第53期 (2026-12-28) [HTML](docs/top50-2026-W53.html) · [MD](releases/top50-2026-W53.md)

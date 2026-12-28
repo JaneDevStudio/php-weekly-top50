@@ -3,7 +3,7 @@
         'name' => 'usr/php-hot-repo-top50',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '8c6d6873ec55ed499ca9db0c230782000c3012d0',
+        'reference' => '26c46e4039fd1dbd24f35ad092d687a5c14e32bc',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -103,7 +103,7 @@
         'usr/php-hot-repo-top50' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '8c6d6873ec55ed499ca9db0c230782000c3012d0',
+            'reference' => '26c46e4039fd1dbd24f35ad092d687a5c14e32bc',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
